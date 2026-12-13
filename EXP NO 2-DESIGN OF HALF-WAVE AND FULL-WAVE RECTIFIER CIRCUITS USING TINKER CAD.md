@@ -8,9 +8,15 @@
 
 
 ## tinker cad circuit diagram
+<img width="576" height="1280" alt="WhatsApp Image 2026-12-13 at 2 14 11 PM" src="https://github.com/user-attachments/assets/002abe2f-4f96-4441-8029-95b606d48294" />
 
 ## ripple factor calculation
+<img width="738" height="1280" alt="WhatsApp Image 2026-12-13 at 2 14 10 PM" src="https://github.com/user-attachments/assets/cba9769d-21b5-4d4f-aee6-6b2ac95d1423" />
+<img width="756" height="1280" alt="WhatsApp Image 2026-12-13 at 2 14 09 PM (1)" src="https://github.com/user-attachments/assets/a8529794-f7eb-4e67-ae0a-2d7d4e3f5d09" />
 
 ## output graph
+<img width="724" height="1280" alt="WhatsApp Image 2026-12-13 at 2 14 10 PM (1)" src="https://github.com/user-attachments/assets/1af80298-69a0-438b-90fa-e6c3921614d1" />
 
 ## result
+<img width="1354" height="1600" alt="WhatsApp Image 2026-12-13 at 2 14 08 PM" src="https://github.com/user-attachments/assets/01b12148-4a75-4719-9945-97e207bcdfdf" />
+
