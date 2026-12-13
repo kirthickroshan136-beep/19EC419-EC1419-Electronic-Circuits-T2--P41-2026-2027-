@@ -6,8 +6,13 @@
 <img width="643" height="150" alt="image" src="https://github.com/user-attachments/assets/20f3fa20-64ed-4f77-bd24-223155f63f1d" />
 
 
-## tabulation
+## CIRCUIT DIAGRAM
+<img width="712" height="1280" alt="image" src="https://github.com/user-attachments/assets/108469da-0062-4cce-9e4e-9aab2ac0cc04" />
+
 
 ## attach graph sheet
+<img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/2fd2793c-1936-4f1a-adc1-9eeffd7120a2" />
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/0d45c83e-d8e2-4dbb-9d9b-058eb9e4b183" />
 
 ## result
+<img width="777" height="1280" alt="image" src="https://github.com/user-attachments/assets/df23b2dc-5c69-44da-93b8-d60c9d67e719" />
