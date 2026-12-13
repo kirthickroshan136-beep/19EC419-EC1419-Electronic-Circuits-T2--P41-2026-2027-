@@ -26,8 +26,11 @@
 ## LT spice output graph
 
 ## Tabulation
+<img width="1545" height="734" alt="image" src="https://github.com/user-attachments/assets/540ccd46-86aa-40d0-8ff6-a80ad1e906e7" />
 
 
 ## calculation
+<img width="1576" height="1600" alt="image" src="https://github.com/user-attachments/assets/856ef952-0533-4fbd-bd4b-864b1b0b325f" />
 
 ## result
+<img width="707" height="473" alt="image" src="https://github.com/user-attachments/assets/cd04ef29-8f94-4be4-900f-29fd43d1932d" />
