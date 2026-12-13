@@ -7,8 +7,12 @@
 <img width="657" height="237" alt="image" src="https://github.com/user-attachments/assets/a0ed600c-09a4-4e95-abce-8df086ebec6b" />
 
 
-## Tabulation
+## CIRCUIT DIAGRAM
+<img width="883" height="1280" alt="image" src="https://github.com/user-attachments/assets/90fb255f-7dfe-4c76-b148-734d65965fe8" />
+
 
 ## attach semilog graph
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/b8f62bfa-5da5-4993-bee5-f16e733f6301" />
 
 ## result
+![Uploading image.png…]()
