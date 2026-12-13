@@ -9,9 +9,14 @@
 
 
 ## tabulation
+<img width="1545" height="734" alt="image" src="https://github.com/user-attachments/assets/536c2501-ba4a-47d6-a31b-bb39ce2af60d" />
 
 ## output graph sheet
+<img width="1546" height="1600" alt="image" src="https://github.com/user-attachments/assets/0cd6538e-1410-40f8-b0c8-69e86278d0f8" />
 
-## calculation
+
+## CIRCUIT DIAGRAM
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/b933e257-11e0-41e8-bccb-c1be8d5bf793" />
 
 ## result
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/b1bc0b97-022a-4d63-9524-309fb92b9fa5" />
